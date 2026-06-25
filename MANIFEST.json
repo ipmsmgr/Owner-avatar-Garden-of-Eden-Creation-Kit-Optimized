@@ -1,0 +1,217 @@
+{
+  "name": "LLM Project Starter Kit",
+  "version": "2.6.0",
+  "created_utc": "2026-06-16T00:00:00Z",
+  "description": "Tool-neutral starter kit for guiding users from ideas or repositories to downloadable Markdown artifacts, with explicit project naming intake, final prompt artifact contracts, agentic implementation loop requirements, and a required Devil's Advocate Gate to block scope drift and unsupported assumptions.",
+  "primary_entrypoint": "COPY_PASTE_THIS_FIRST.txt",
+  "secondary_entrypoint": "START_HERE.md",
+  "supported_workflows": [
+    "new_project_from_idea",
+    "existing_project_change",
+    "fork_existing_project_into_new_project",
+    "audit_or_codebase_understanding_only"
+  ],
+  "final_output_rule": "Always produce a downloadable Markdown artifact as the starter-kit output. Implementation workflows produce final standalone prompts for a downstream coding agent; they do not generate or modify project code in the starter-kit workflow. Audit/understanding-only workflows produce codebase assessment reports unless the user explicitly requests a follow-up implementation prompt.",
+  "agent_tool_naming": "Tool-neutral by default. Use {{AGENT_TOOL_NAME}} or the user-selected coding agent/tool only for implementation prompts.",
+  "files": [
+    {
+      "path": "COPY_PASTE_THIS_FIRST.txt",
+      "bytes": 1923
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 6268
+    },
+    {
+      "path": "QUICK_START.md",
+      "bytes": 1643
+    },
+    {
+      "path": "README.md",
+      "bytes": 7479
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 4840
+    },
+    {
+      "path": "START_HERE_AUDIT_ONLY.md",
+      "bytes": 1434
+    },
+    {
+      "path": "START_HERE_EXISTING_PROJECT.md",
+      "bytes": 1990
+    },
+    {
+      "path": "START_HERE_FORK_PROJECT.md",
+      "bytes": 2009
+    },
+    {
+      "path": "START_HERE_NEW_PROJECT.md",
+      "bytes": 1570
+    },
+    {
+      "path": "checklists/codebase_understanding_report_checklist.md",
+      "bytes": 1253
+    },
+    {
+      "path": "checklists/devils_advocate_gate.md",
+      "bytes": 969
+    },
+    {
+      "path": "checklists/existing_project_change_checklist.md",
+      "bytes": 1257
+    },
+    {
+      "path": "checklists/final_markdown_artifact_checklist.md",
+      "bytes": 990
+    },
+    {
+      "path": "checklists/final_prompt_artifact_checklist.md",
+      "bytes": 1376
+    },
+    {
+      "path": "checklists/fork_project_checklist.md",
+      "bytes": 1353
+    },
+    {
+      "path": "checklists/project_generation_checklist.md",
+      "bytes": 1949
+    },
+    {
+      "path": "checklists/repository_cleanliness_gate.md",
+      "bytes": 1231
+    },
+    {
+      "path": "docs/AGENT_TOOL_SELECTION.md",
+      "bytes": 1632
+    },
+    {
+      "path": "docs/AUDIT_FIRST_WORKFLOW.md",
+      "bytes": 2104
+    },
+    {
+      "path": "docs/CODEBASE_UNDERSTANDING_WORKFLOW.md",
+      "bytes": 2556
+    },
+    {
+      "path": "docs/DEVILS_ADVOCATE_GATE.md",
+      "bytes": 4216
+    },
+    {
+      "path": "docs/EXISTING_PROJECT_WORKFLOW.md",
+      "bytes": 3093
+    },
+    {
+      "path": "docs/FINAL_MARKDOWN_ARTIFACT_CONTRACT.md",
+      "bytes": 5621
+    },
+    {
+      "path": "docs/FINAL_PROMPT_OUTPUT_CONTRACT.md",
+      "bytes": 601
+    },
+    {
+      "path": "docs/FORK_PROJECT_WORKFLOW.md",
+      "bytes": 3467
+    },
+    {
+      "path": "docs/LLM_ORCHESTRATOR_INSTRUCTIONS.md",
+      "bytes": 6251
+    },
+    {
+      "path": "docs/PROJECT_CREATION_WORKFLOW.md",
+      "bytes": 3016
+    },
+    {
+      "path": "examples/example_codebase_understanding_report.md",
+      "bytes": 1461
+    },
+    {
+      "path": "examples/example_existing_project_change_brief.md",
+      "bytes": 1456
+    },
+    {
+      "path": "examples/example_fork_project_brief.md",
+      "bytes": 1515
+    },
+    {
+      "path": "examples/example_idea_to_brief.md",
+      "bytes": 3547
+    },
+    {
+      "path": "templates/AGENTS.md.template",
+      "bytes": 2752
+    },
+    {
+      "path": "templates/README_PROJECT_TEMPLATE.md",
+      "bytes": 624
+    },
+    {
+      "path": "templates/agent_existing_project_prompt_shell.md",
+      "bytes": 3636
+    },
+    {
+      "path": "templates/agent_fork_project_prompt_shell.md",
+      "bytes": 3913
+    },
+    {
+      "path": "templates/agent_master_project_prompt_template_best.md",
+      "bytes": 52423
+    },
+    {
+      "path": "templates/agent_new_project_prompt_shell.md",
+      "bytes": 3294
+    },
+    {
+      "path": "templates/agent_tool_profile_template.md",
+      "bytes": 725
+    },
+    {
+      "path": "templates/audit_followup_prompt_template.md",
+      "bytes": 2330
+    },
+    {
+      "path": "templates/codebase_assessment_template.md",
+      "bytes": 1824
+    },
+    {
+      "path": "templates/codebase_understanding_report_template.md",
+      "bytes": 2347
+    },
+    {
+      "path": "templates/existing_project_change_brief_template.md",
+      "bytes": 1459
+    },
+    {
+      "path": "templates/existing_project_intake_prompt.md",
+      "bytes": 1105
+    },
+    {
+      "path": "templates/final_markdown_artifact_template.md",
+      "bytes": 798
+    },
+    {
+      "path": "templates/final_prompt_markdown_artifact_template.md",
+      "bytes": 5372
+    },
+    {
+      "path": "templates/fork_project_brief_template.md",
+      "bytes": 1740
+    },
+    {
+      "path": "templates/fork_project_intake_prompt.md",
+      "bytes": 1193
+    },
+    {
+      "path": "templates/new_project_intake_prompt.md",
+      "bytes": 2154
+    },
+    {
+      "path": "templates/project_brief_template.md",
+      "bytes": 2739
+    }
+  ],
+  "agentic_implementation_loop": "Implementation prompts require inspect -> implement -> validate -> fix -> rerun -> repeat until checks pass or blockers are documented.",
+  "project_naming_intake": "Implementation workflows ask what the project should be called, or whether the LLM should choose a reasonable working name used in briefs, prompts, package names, filenames, and docs.",
+  "devils_advocate_gate": "Required scope-control and evidence-control review gate. Starter-kit artifacts must run the gate before brief/assessment/report/final prompt presentation, and implementation prompts require downstream coding agents to run the review before each implementation iteration and final delivery."
+}

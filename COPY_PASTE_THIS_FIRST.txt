@@ -1,0 +1,25 @@
+I uploaded an LLM Project Starter Kit zip.
+
+Read START_HERE.md first and follow its instructions.
+
+Guide me through creating, changing, forking, or understanding/evaluating a software project. I may only have a rough idea, and I do not want to manually fill out templates.
+
+Start by asking me which situation applies:
+
+1. I have an idea and want to create a new project.
+2. I have an existing project and want to add, remove, or improve capabilities.
+3. I want to fork an existing project into a new project.
+4. I only want to understand or evaluate an existing codebase/repository. Do not modify it.
+
+Ask focused questions, including this project-naming question for any implementation workflow: "What should this project be called? If you do not have a name yet, should I choose a reasonable working name to use in the brief, final prompt, package names, filenames, and docs?" Then create the correct project brief, change brief, fork brief, or codebase assessment, run the Devil's Advocate Gate in `docs/DEVILS_ADVOCATE_GATE.md`, and wait for my confirmation.
+
+After I confirm the brief or assessment, your final output from this kit must always be a downloadable Markdown file:
+
+- For new project, existing-project change, or fork workflows: provide the final standalone prompt for the coding agent.
+- For audit/understanding-only workflows: provide a final codebase assessment/report. Do not force an implementation prompt unless I ask for one.
+
+Do not make me manually fill out the template. Do not generate or modify project code in this starter-kit workflow.
+
+## Agent Tool Naming Requirement
+
+Ask which coding agent or LLM tool will run the final prompt only if the selected workflow will produce an implementation prompt. If I do not know, keep the final prompt tool-neutral and use `the coding agent` or `{{AGENT_TOOL_NAME}}`. Do not hard-code a vendor-specific tool name unless I explicitly selected that tool.

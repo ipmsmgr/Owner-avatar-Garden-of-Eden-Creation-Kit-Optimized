@@ -1,0 +1,92 @@
+# AGENTS.md
+
+Repository instructions for LLM/coding agents working in this project.
+
+## Project Overview
+
+- Project name:
+- Project purpose:
+- Primary users:
+- Main interfaces:
+  - [ ] CLI
+  - [ ] Web UI
+  - [ ] API
+  - [ ] Library
+  - [ ] Notebook/demo
+  - [ ] Other:
+
+## Non-Negotiable Rules
+
+- Do not create stubs, mocks, fake success paths, or synthetic runtime behavior unless the user explicitly requests prototype-only mode.
+- Do not invent files, functions, modules, commands, APIs, or behavior.
+- Inspect the repository before modifying code.
+- Preserve unrelated behavior.
+- Use minimal diffs.
+- Do not reformat unrelated files.
+- Do not delete or rename public behavior without explicit approval.
+- Update docs/tests/examples when behavior changes.
+- Report validation failures honestly.
+
+## Required Devil's Advocate Review
+
+Before each implementation iteration and before final delivery, verify:
+
+- The change is directly required by the confirmed scope.
+- Repository evidence supports the file, command, API, schema, or behavior being changed.
+- The change preserves unrelated behavior.
+- The change is the smallest safe change.
+- No unapproved dependency, rewrite, public contract change, or artifact change is being introduced.
+- No non-negotiable rule is being violated.
+
+If any item fails, stop and report the blocker instead of guessing or continuing.
+
+## Build / Run / Test Commands
+
+Document actual commands for this repository.
+
+```bash
+# install
+
+# run
+
+# test
+
+# lint/typecheck, if applicable
+```
+
+If a command is unknown, write `UNKNOWN` rather than inventing one.
+
+## Source Code Rules
+
+- Keep implementation aligned with documented behavior.
+- Prefer simple, maintainable code.
+- Keep responsibilities separated.
+- Avoid broad rewrites unless explicitly approved.
+- Avoid new dependencies unless justified.
+
+## Documentation Rules
+
+- README must describe actual behavior.
+- Usage examples must be runnable or clearly marked as illustrative.
+- Remove stale references after renames/forks.
+- Document known limitations.
+
+## Diff Discipline
+
+Every changed file must have a reason. Do not touch unrelated files. Do not reformat or reorder unrelated code. Summarize changed files in the final response.
+
+## Repository Cleanliness Gate
+
+Before packaging or final delivery, remove cache/build artifacts such as `__pycache__`, `.pytest_cache`, `.mypy_cache`, `.ruff_cache`, `.ipynb_checkpoints`, `node_modules`, `dist`, `build`, `.DS_Store`, temporary logs, local virtual environments, and credentials.
+
+## Final Response Requirements
+
+Final responses should include:
+
+- what changed
+- files changed and why
+- validation commands run
+- validation results
+- known limitations
+- cleanup performed
+- artifact/package path, if generated
